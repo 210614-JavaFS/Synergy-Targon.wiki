@@ -14,4 +14,11 @@ christian: in the beginning we had no brainstorm, the main code was there from d
 
 fletcher: i started the project assuming it was individual, and then that left the group with less involvement, agree with the other main points, need better cooperation / communication and spreading the workload, need to get unanimous / super majority agreement for meetings, disagreement about demo need to prepare
 
+Summary of the good:
+
+Summary of the bad:
+
+
+
+
 Project A Repo: [here](https://github.com/210614-JavaFS/Synergy-Targon-ProjA)
