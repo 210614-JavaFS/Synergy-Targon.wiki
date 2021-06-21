@@ -13,3 +13,5 @@ lou: only issue was communication and workload, wants to do more
 christian: in the beginning we had no brainstorm, the main code was there from dalton and fletcher so there was less collaboration, we didn't bug check the main code, need to get unanimous agreement for meetings
 
 fletcher: i started the project assuming it was individual, and then that left the group with less involvement, agree with the other main points, need better cooperation / communication and spreading the workload, need to get unanimous / super majority agreement for meetings
+
+Project A: [here](https://github.com/210614-JavaFS/Synergy-Targon-ProjA)
