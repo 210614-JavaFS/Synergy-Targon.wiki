@@ -7,4 +7,4 @@ Welcome to the Synergy-Targon wiki!<br>
 <br>Project B:
 <br>[projectB_Backlog](https://github.com/210614-JavaFS/Synergy-Targon/wiki/projectB_Backlog)
 
-Project B Standup: [here](https://github.com/210614-JavaFS/Synergy-Targon-ProjB.wiki.git)
+Project B Standup: [here](https://github.com/210614-JavaFS/Synergy-Targon-ProjB/wiki/Project-B-Standouts)
