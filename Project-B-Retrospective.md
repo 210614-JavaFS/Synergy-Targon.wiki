@@ -1,1 +1,1 @@
-have a concrete plan before starting coding.
+have a concrete plan before start coding.
