@@ -8,5 +8,5 @@ Welcome to the Synergy-Targon wiki!<br>
 <br>Project B: [projectB_Backlog](https://github.com/210614-JavaFS/Synergy-Targon/wiki/projectB_Backlog)
 
 Standups:
-Project B Standup: [here](https://github.com/210614-JavaFS/Synergy-Targon-ProjB/wiki/Project-B-Standouts)
+<br> Project B Standup: [here](https://github.com/210614-JavaFS/Synergy-Targon-ProjB/wiki/Project-B-Standouts)
 <br> Week 1: [here](https://github.com/210614-JavaFS/Synergy-Targon/wiki/Week-1)
