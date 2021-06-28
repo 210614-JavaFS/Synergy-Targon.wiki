@@ -9,4 +9,4 @@ Welcome to the Synergy-Targon wiki!<br>
 
 Standups:
 Project B Standup: [here](https://github.com/210614-JavaFS/Synergy-Targon-ProjB/wiki/Project-B-Standouts)
-Week 1: [here](https://github.com/210614-JavaFS/Synergy-Targon/wiki/Week-1)
+<br> Week 1: [here](https://github.com/210614-JavaFS/Synergy-Targon/wiki/Week-1)
