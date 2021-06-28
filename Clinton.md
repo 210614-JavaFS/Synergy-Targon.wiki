@@ -1,1 +1,2 @@
-6/28/21 - Brainstorm (maybe psuedocode out my ideas) about project-0 structure. Study up for QC. Add new notes from today's lecture onto quizlet.
+6/28/21 - Created Kahoot from week A & B on weekend. Reviewed notes this morning. 
+          Today I plant to plan out project-0 structure, review more notes, and add new notes from today's lecture onto quizlet.
