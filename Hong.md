@@ -1,1 +1,1 @@
-6/28/21 - 
+6/28/21 - Last week we finished projects B and done the presentation.  This week I'm looking to continue learning lectures, review SQL and Java, also get project 0 started.  No blockers.
