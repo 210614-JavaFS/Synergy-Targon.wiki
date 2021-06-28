@@ -1,1 +1,1 @@
-6/28/21 - 
+6/28/21 - Reflected on the presentation on Friday. Reviewed notes. Looked into project0 and started planning ideas.
