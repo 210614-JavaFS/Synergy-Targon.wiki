@@ -1,2 +1,2 @@
-6/28/21 - Created Kahoot from week A & B on weekend. Reviewed notes this morning. 
+6/28/21 - Created Kahoot from week A & B on weekend. Reviewed notes this morning. Having some Tomcat issues.
           Today I hope to plan out project-0 structure, review more notes, and add new notes from today's lecture onto quizlet.
