@@ -1,1 +1,1 @@
-6/28/21 - 
+6/28/21 - Brainstorm (maybe psuedocode out my ideas) about project-0 structure. Study up for QC. Add new notes from today's lecture onto quizlet.
