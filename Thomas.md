@@ -1,1 +1,1 @@
-6/28/21 - 
+6/28/21 - studied over the weekend and looking to learn about SQL
