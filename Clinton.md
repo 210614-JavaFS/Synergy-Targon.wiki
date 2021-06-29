@@ -1,2 +1,4 @@
 6/28/21 - Created Kahoot from week A & B on weekend. Reviewed notes this morning. Having some Tomcat issues.
           Today I hope to plan out project-0 structure, review more notes, and add new notes from today's lecture onto quizlet.
+
+6/29/21 - learned maven and testing, thought through structure for the project and started it, plan on studying for assessment on thrusday, no blockers.
