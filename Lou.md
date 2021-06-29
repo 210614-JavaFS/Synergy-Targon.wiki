@@ -1,1 +1,3 @@
 6/28/21 - Reflected on the presentation on Friday. Reviewed notes. Looked into project0 and started planning ideas.
+
+6/29/21 -  went over unit testing yesterday and started the project, waiting to learn sql, no blockers
