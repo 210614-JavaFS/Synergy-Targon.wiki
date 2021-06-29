@@ -1,1 +1,2 @@
 6/28/21 - Last week we finished projects B and done the presentation.  This week I'm looking to continue learning lectures, review SQL and Java, also get project 0 started.  No blockers.
+6/29/21 - Yesterday we went over Maven, Junit, Thread, wrapper class, singleton and factory.  I did part of the project 0.  Today I plan to listen to more lecture, and work on project 0.  Blocker is no access to database.
