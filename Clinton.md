@@ -2,3 +2,5 @@
           Today I hope to plan out project-0 structure, review more notes, and add new notes from today's lecture onto quizlet.
 
 6/29/21 - learned maven and testing, thought through structure for the project and started it, plan on studying for assessment on thrusday, no blockers.
+
+6/30/21 -  learned about loggers and linux command line, added more to kahoot for studying, no blockers
