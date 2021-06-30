@@ -1,3 +1,5 @@
 6/28/21 - 
 
 6/29/21 - went over maven, started outline for project, today we'll go over linux command line, continue studying for qc assessments, blockers are not having knowledge yet in sql.
+
+6/30/21 - learned about last few tools in java, log4J, maven, going to study more for assessment
