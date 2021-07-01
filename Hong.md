@@ -5,3 +5,6 @@
 <br>6/30/21 - Yesterday we went over logging, backlog and SLF4J, we also learned some bash commands, docker and postgresSQL.
 <br>I also did my own study, reviewing java topics.  Today I plan to finish the review and start examining how much I memorized.
 <br>No blocker.
+<br>6/31/21 - Yesterday we did the demo, also I reviewed the lecture over the last two weeks.
+<br>Today I expect to do more review and finish the one on one.
+<br>No blocker.
