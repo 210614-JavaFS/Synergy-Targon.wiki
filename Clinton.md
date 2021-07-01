@@ -4,3 +4,5 @@
 6/29/21 - learned maven and testing, thought through structure for the project and started it, plan on studying for assessment on thrusday, no blockers.
 
 6/30/21 -  learned about loggers and linux command line, added more to kahoot for studying, no blockers
+
+6/31/21 - Reviewed and used kahoot to study, followed along on the adventure game.
