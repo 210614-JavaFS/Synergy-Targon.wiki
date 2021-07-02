@@ -5,3 +5,5 @@
 6/30/21 -  finished learning about java yesterday, needs to study for assessment, no blockers
 
 7/1/21 - followed along on the adventure game, went over notes to prepare for 1:1
+
+7/2/21 - starting project, no blockers
