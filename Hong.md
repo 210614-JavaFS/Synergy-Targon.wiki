@@ -10,3 +10,6 @@
 <br>6/31/21 - Yesterday we did the demo, also I reviewed the lecture over the last two weeks.
 <br>Today I expect to do more review and finish the one on one.
 <br>No blocker.
+<br>7/1/21 - Yesterday we did the one on one with Tim, I was reviewing the lecture for the entire time.
+<br>Today I'll try to learn postgresSQL and make a database for my project 0.
+<br>No blocker.
