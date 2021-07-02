@@ -5,3 +5,5 @@
 6/30/21 - went over linux command line, continuing to study, no blockers
 
 7/1/21 - studied and followed along on the adventure game
+
+7/2/21 - Will start working on project, no blockers
