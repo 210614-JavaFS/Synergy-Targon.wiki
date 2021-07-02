@@ -5,4 +5,4 @@
 
 6/30/21 -  learned about loggers and linux command line, added more to kahoot for studying, no blockers
 
-6/31/21 - Reviewed and used kahoot to study, followed along on the adventure game.
+7/1/21 - Reviewed and used kahoot to study, followed along on the adventure game.
