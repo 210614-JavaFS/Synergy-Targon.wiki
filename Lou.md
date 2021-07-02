@@ -4,4 +4,4 @@
 
 6/30/21 - did review for assessment, learned command lines
 
-6/31/21 - studied for the 1:1 and followed along on the adventure game
+7/1/21 - studied for the 1:1 and followed along on the adventure game
