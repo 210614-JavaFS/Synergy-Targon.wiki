@@ -5,3 +5,5 @@
 6/30/21 - Studied for 1 on 1 assessment, learned about log4J, waiting to learn about SQL.
 
 7/1/21 - Studied for 1:1 and worked on a adventure game to cover everything we learned in java
+
+7/2/21 - Continued to study for 1:1, worked on project, no blockers
