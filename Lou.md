@@ -5,3 +5,5 @@
 6/30/21 - did review for assessment, learned command lines
 
 7/1/21 - studied for the 1:1 and followed along on the adventure game
+
+7/2/21 - worked on project and reviewed, no blockers
