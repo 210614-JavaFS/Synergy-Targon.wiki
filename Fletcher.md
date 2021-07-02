@@ -4,4 +4,4 @@
 
 6/30/21 - learned about last few tools in java, log4J, maven, going to study more for assessment
 
-6/31/21 - followed on the adventure game, studied for the 1:1, going to continue working on project after assessment
+7/1/21 - followed on the adventure game, studied for the 1:1, going to continue working on project after assessment
