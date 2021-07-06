@@ -1,3 +1,5 @@
+**Week 1:**
+
 <br>7/6/21 - Last week we studied AWS and I learned how to use docker and postgreSQL, this week I'll try to finish project 0, get pass the quiz and QC.
 <br>No blocker.
 <br>7/2/21 - Yesterday we did the one on one with Tim, I was reviewing the lecture for the entire time.
