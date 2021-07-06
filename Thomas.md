@@ -7,3 +7,5 @@
 7/1/21 - Studied for 1:1 and worked on a adventure game to cover everything we learned in java
 
 7/2/21 - Continued to study for 1:1, worked on project, no blockers
+
+7/6/21 - Continued studying for QC and our quiz
