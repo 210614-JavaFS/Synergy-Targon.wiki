@@ -7,3 +7,5 @@
 7/1/21 - studied and followed along on the adventure game
 
 7/2/21 - Will start working on project, no blockers
+
+7/6/21 - Continued studying, no blockers
