@@ -1,3 +1,5 @@
+**Week 1:**
+
 6/28/21 - studied over the weekend and looking to learn about SQL
 
 6/29/21 - went over maven and unit testing, started project and no blockers
@@ -7,5 +9,7 @@
 7/1/21 - Studied for 1:1 and worked on a adventure game to cover everything we learned in java
 
 7/2/21 - Continued to study for 1:1, worked on project, no blockers
+
+**Week 2:**
 
 7/6/21 - Continued studying for QC and our quiz
