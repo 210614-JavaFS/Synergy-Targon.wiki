@@ -4,6 +4,7 @@
 <br>No blocker.
 
 **Week 1:**
+
 <br>7/2/21 - Yesterday we did the one on one with Tim, I was reviewing the lecture for the entire time.
 <br>Today I'll try to import postgresSQL driver and make a database for my project 0.
 <br>No blocker.
