@@ -1,16 +1,16 @@
-<br>6/28/21 - Last week we finished projects B and done the presentation.  This week I'm looking to continue learning lectures, 
-<br>review SQL and Java, also get project 0 started.
-<br>No blockers.
-<br>6/29/21 - Yesterday we went over Maven, Junit, Thread, wrapper class, singleton and factory.  I did part of the project 0.
-<br>Today I plan to listen to more lecture, and work on project 0.
-<br>Blocker is no access to database.
-<br>6/30/21 - Yesterday we went over logging, backlog and SLF4J, we also learned some bash commands, docker and postgresSQL.
-<br>I also did my own study, reviewing java topics.  Today I plan to finish the review and start examining how much I memorized.
+<br>7/6/21 - Last week we studied 
+<br>7/2/21 - Yesterday we did the one on one with Tim, I was reviewing the lecture for the entire time.
+<br>Today I'll try to import postgresSQL driver and make a database for my project 0.
 <br>No blocker.
 <br>7/1/21 - Yesterday we did the demo, also I reviewed the lecture over the last two weeks.
 <br>Today I expect to do more review and finish the one on one.
 <br>No blocker.
-<br>7/2/21 - Yesterday we did the one on one with Tim, I was reviewing the lecture for the entire time.
-<br>Today I'll try to import postgresSQL driver and make a database for my project 0.
+<br>6/30/21 - Yesterday we went over logging, backlog and SLF4J, we also learned some bash commands, docker and postgresSQL.
+<br>I also did my own study, reviewing java topics.  Today I plan to finish the review and start examining how much I memorized.
 <br>No blocker.
-<br>7/6/21 - Continued studying and working on the project. Learned some more about Docker
+<br>6/29/21 - Yesterday we went over Maven, Junit, Thread, wrapper class, singleton and factory.  I did part of the project 0.
+<br>Today I plan to listen to more lecture, and work on project 0.
+<br>Blocker is no access to database.
+<br>6/28/21 - Last week we finished projects B and done the presentation.  This week I'm looking to continue learning lectures, 
+<br>review SQL and Java, also get project 0 started.
+<br>No blockers.
