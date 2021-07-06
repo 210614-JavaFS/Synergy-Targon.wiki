@@ -7,3 +7,5 @@
 7/1/21 - followed on the adventure game, studied for the 1:1, going to continue working on project after assessment
 
 7/2/21 -  Continuing to work on project, no blockers
+
+7/6/21 - Worked some on the project and continued studying for QC and quiz
