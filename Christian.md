@@ -1,3 +1,5 @@
+**Week 1:**
+
 6/28/21 - 
 
 6/29/21 - going to start project and continue studying for assessment on Thursday, no blockers
@@ -7,5 +9,7 @@
 7/1/21 - followed along on the adventure game, went over notes to prepare for 1:1
 
 7/2/21 - starting project, no blockers
+
+**Week 2:**
 
 7/6/21 - continued to review and study for QC and quiz
