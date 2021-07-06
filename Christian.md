@@ -7,3 +7,5 @@
 7/1/21 - followed along on the adventure game, went over notes to prepare for 1:1
 
 7/2/21 - starting project, no blockers
+
+7/6/21 - continued to review and study for QC and quiz
