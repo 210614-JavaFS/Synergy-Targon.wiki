@@ -1,3 +1,5 @@
+**Week 1:**
+
 6/28/21 - 
 
 6/29/21 - went over maven, started outline for project, today we'll go over linux command line, continue studying for qc assessments, blockers are not having knowledge yet in sql.
@@ -7,5 +9,7 @@
 7/1/21 - followed on the adventure game, studied for the 1:1, going to continue working on project after assessment
 
 7/2/21 -  Continuing to work on project, no blockers
+
+**Week 2:**
 
 7/6/21 - Worked some on the project and continued studying for QC and quiz
