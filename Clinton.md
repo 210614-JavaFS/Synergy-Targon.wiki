@@ -8,3 +8,5 @@
 7/1/21 - Reviewed and used kahoot to study, followed along on the adventure game.
 
 7/2/21 - Reviewed for 1:1, going to work on project, no blockers
+
+7/6/21 - Learned about AWS and worked on the project
