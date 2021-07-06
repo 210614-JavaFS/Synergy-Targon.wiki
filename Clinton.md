@@ -1,3 +1,5 @@
+**Week 1:**
+
 6/28/21 - Created Kahoot from week A & B on weekend. Reviewed notes this morning. Having some Tomcat issues.
           Today I hope to plan out project-0 structure, review more notes, and add new notes from today's lecture onto quizlet.
 
@@ -8,5 +10,7 @@
 7/1/21 - Reviewed and used kahoot to study, followed along on the adventure game.
 
 7/2/21 - Reviewed for 1:1, going to work on project, no blockers
+
+**Week 2:**
 
 7/6/21 - Learned about AWS and worked on the project
