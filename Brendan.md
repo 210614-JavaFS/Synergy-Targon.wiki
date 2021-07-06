@@ -1,3 +1,5 @@
+**Week 1:**
+
 6/28/21 - 
 
 6/29/21 - going to start the project, no blockers
@@ -7,5 +9,7 @@
 7/1/21 - studied and followed along on the adventure game
 
 7/2/21 - Will start working on project, no blockers
+
+**Week 2:**
 
 7/6/21 - Continued studying, no blockers
