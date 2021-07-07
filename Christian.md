@@ -13,3 +13,5 @@
 **Week 2:**
 
 7/6/21 - continued to review and study for QC and quiz
+
+7/7/21 - learned how to set up a database in AWS, no blockers
