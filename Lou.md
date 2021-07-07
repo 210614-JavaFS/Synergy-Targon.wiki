@@ -1,3 +1,5 @@
+**Week 1:**
+
 6/28/21 - Reflected on the presentation on Friday. Reviewed notes. Looked into project0 and started planning ideas.
 
 6/29/21 -  went over unit testing yesterday and started the project, waiting to learn sql, no blockers
@@ -8,4 +10,8 @@
 
 7/2/21 - worked on project and reviewed, no blockers
 
+**Week 2:**
+
 7/6/21 - Continued studying and worked on the project.
+
+7/7/21 - Learned how to set up a database, continued working on the project, no blockers
