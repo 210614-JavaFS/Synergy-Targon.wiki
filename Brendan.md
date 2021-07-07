@@ -13,3 +13,5 @@
 **Week 2:**
 
 7/6/21 - Continued studying, no blockers
+
+7/7/21 - learned more about AWS, completed hackerrank challenges, no blockers
