@@ -1,4 +1,5 @@
 **Week 2:**
+
 <br>7/7/21 - Yesterday we did QC and quiz, and we learned about AWS hosting database. Today I'll work on project 0 and listen to lecture.
 <br>No blocker.
 <br>7/6/21 - Last week we studied AWS and I learned how to use docker and postgreSQL, this week I'll try to finish project 0, get pass the quiz and QC.
