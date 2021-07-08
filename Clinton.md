@@ -14,3 +14,5 @@
 **Week 2:**
 
 7/6/21 - Learned about AWS and worked on the project
+
+7/8/21 - Learned about SQL and writing a database and the scripts in the database, continued working on the project, no blockers
