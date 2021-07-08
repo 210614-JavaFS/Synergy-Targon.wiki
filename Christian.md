@@ -15,3 +15,5 @@
 7/6/21 - continued to review and study for QC and quiz
 
 7/7/21 - learned how to set up a database in AWS, no blockers
+
+7/8/21 - learned about SQL and continued to work on project, no blockers
