@@ -15,3 +15,5 @@
 7/6/21 - Continued studying for QC and our quiz
 
 7/7/21 - Continued working on project, looking to learn how to apply database to project, no blockers
+
+7/8/21 - Learned keywords for SQL, continued working on project, no blockers
