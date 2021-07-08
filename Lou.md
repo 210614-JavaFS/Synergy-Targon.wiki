@@ -15,3 +15,5 @@
 7/6/21 - Continued studying and worked on the project.
 
 7/7/21 - Learned how to set up a database, continued working on the project, no blockers
+
+7/8/21 - Learned about SQL and continued working on the project, no blockers
