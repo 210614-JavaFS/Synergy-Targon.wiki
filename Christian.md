@@ -17,3 +17,5 @@
 7/7/21 - learned how to set up a database in AWS, no blockers
 
 7/8/21 - learned about SQL and continued to work on project, no blockers
+
+7/9/21 - learned about connectivity for applying the database for our project, no blockers
