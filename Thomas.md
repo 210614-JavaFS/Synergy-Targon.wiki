@@ -17,3 +17,6 @@
 7/7/21 - Continued working on project, looking to learn how to apply database to project, no blockers
 
 7/8/21 - Learned keywords for SQL, continued working on project, no blockers
+
+7/9/21 - learned how to access database within our project, continued work on project, no blockers
+
