@@ -17,3 +17,5 @@
 7/7/21 - learned more about AWS, completed hackerrank challenges, no blockers
 
 7/8/21 - learned about SQL, continued working on the project, no blockers
+
+7/9/21 - learned about JDBC and applying it to our project, continuing to work on project, no blockers
