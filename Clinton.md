@@ -16,3 +16,5 @@
 7/6/21 - Learned about AWS and worked on the project
 
 7/8/21 - Learned about SQL and writing a database and the scripts in the database, continued working on the project, no blockers
+
+7/9/21 - worked on project and learned how to connect database to project, no blockers
