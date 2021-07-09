@@ -1,5 +1,7 @@
 **Week 2:**
 
+<br>7/9/21 - Yesterday we learned SQL, java sql package, DAO pattern and I finish part of project 0. Today I'll try finishing all the functionality for project 0.
+<br>No blocker.
 <br>7/8/21 - Yesterday we learned SQL, and I finish part of project 0. Today I'll keep on finishing the project 0, hopefully get it done by tomorrow.
 <br>No blocker.
 <br>7/7/21 - Yesterday we did QC and quiz, and we learned about AWS hosting database. Today I'll work on project 0 and listen to lecture.
