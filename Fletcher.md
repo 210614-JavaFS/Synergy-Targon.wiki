@@ -15,3 +15,5 @@
 7/6/21 - Worked some on the project and continued studying for QC and quiz
 
 7/8/21 - Learned about SQL and more about the database, continued working on the project, no blockers
+
+7/9/21 - learned about JDBC and SQL connectivity, continued working on the project, no blockers
