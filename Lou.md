@@ -17,3 +17,5 @@
 7/7/21 - Learned how to set up a database, continued working on the project, no blockers
 
 7/8/21 - Learned about SQL and continued working on the project, no blockers
+
+7/9/21 - learned about SQL and JDBC connectivity, continued working on the project, no blockers
