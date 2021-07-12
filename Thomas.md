@@ -20,3 +20,6 @@
 
 7/9/21 - learned how to access database within our project, continued work on project, no blockers
 
+**Week 3:**
+
+7/12/21 - studied for 1:1 and continued working on project, no blockers
