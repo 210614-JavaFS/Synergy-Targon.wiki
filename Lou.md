@@ -19,3 +19,7 @@
 7/8/21 - Learned about SQL and continued working on the project, no blockers
 
 7/9/21 - learned about SQL and JDBC connectivity, continued working on the project, no blockers
+
+**Week 3:**
+
+7/12/21 - worked on project, studied a little for 1:1 and plan to do more, no blockers
