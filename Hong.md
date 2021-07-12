@@ -1,3 +1,6 @@
+**Week 3:**
+
+<br>7/12/21 - Last Friday we spent most our time in project 0, I got most of it done.  Today I'll review for quiz and one-on-one.
 **Week 2:**
 
 <br>7/9/21 - Yesterday we learned SQL, java sql package, DAO pattern and I finish part of project 0. Today I'll try finishing all the functionality for project 0.
