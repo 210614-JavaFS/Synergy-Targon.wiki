@@ -18,3 +18,7 @@
 7/8/21 - Learned about SQL and writing a database and the scripts in the database, continued working on the project, no blockers
 
 7/9/21 - worked on project and learned how to connect database to project, no blockers
+
+**Week 3:**
+
+7/12/21 - worked mostly on project over the weekend, wish I had studied more for 1:1, blocker is figuring out how to approve/deny actions in project
