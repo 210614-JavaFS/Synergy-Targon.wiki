@@ -23,3 +23,5 @@
 **Week 3:**
 
 7/12/21 - studied for 1:1 and continued working on project, no blockers
+
+7/13/21 - just about finished with the project, learning html today, no blockers
