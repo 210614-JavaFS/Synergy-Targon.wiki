@@ -23,3 +23,5 @@
 **Week 3:**
 
 7/12/21 - worked on project, studied a little for 1:1 and plan to do more, no blockers
+
+7/13/21 - worked on project, no blockers
