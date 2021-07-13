@@ -1,6 +1,9 @@
 **Week 3:**
 
+<br>7/13/21 - Yesterday I work on project 0.  Today I'll try finish it.
+<br>No blocker.
 <br>7/12/21 - Last Friday we spent most our time in project 0, I got most of it done.  Today I'll review for quiz and one-on-one.
+<br>No blocker.
 <br>
 
 **Week 2:**
