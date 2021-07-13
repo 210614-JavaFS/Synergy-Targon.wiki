@@ -21,3 +21,5 @@
 **Week 3:**
 
 7/12/21 - worked on project, got connectivity to database and studied for 1:1, no blockers
+
+7/13/21 - worked on project, no blockers
