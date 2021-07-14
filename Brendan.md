@@ -25,3 +25,5 @@
 7/12/21 - studied a lot for 1:1 and worked a little on project, no blockers
 
 7/13/21 - did 1:1 yesterday, worked on project and learning html today, no blockers
+
+7/14/21 - 
