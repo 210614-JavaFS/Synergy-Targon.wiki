@@ -26,4 +26,4 @@
 
 7/13/21 - just about finished with the project, learning html today, no blockers
 
-7/14/21 - Learned about HTML and CSS, finished project, no blockers
+7/14/21 - Learned about HTML and CSS, finished project, ready to present, no blockers
