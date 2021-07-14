@@ -26,4 +26,4 @@
 
 7/13/21 - worked on project, no blockers
 
-7/14/21 - 
+7/14/21 - learned html and css, continued working on project and getting ready to present, no blockers
