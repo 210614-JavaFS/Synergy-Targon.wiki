@@ -24,3 +24,5 @@
 7/12/21 - worked mostly on project over the weekend, wish I had studied more for 1:1, blocker is figuring out how to approve/deny actions in project
 
 7/13/21 - worked on project, looking forward to learning html, no blockers
+
+7/14/21 - 
