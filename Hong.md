@@ -1,5 +1,5 @@
 **Week 3:**
-
+<br>7/15/21 - learned about bootstrap, presented project
 <br>7/14/21 - Yesterday We learned HTML after that I was working on project 0.  Today we will do the project demo.
 <br>No blocker.
 <br>7/13/21 - Yesterday I work on project 0.  Today I'll try finish it.
