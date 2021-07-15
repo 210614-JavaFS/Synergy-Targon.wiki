@@ -26,3 +26,5 @@
 7/13/21 - worked on project, looking forward to learning html, no blockers
 
 7/14/21 - learned html and css, continued working on project
+
+7/15/21 - learned about bootstrap, presented project
