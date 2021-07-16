@@ -29,3 +29,5 @@
 7/14/21 - Learned about HTML and CSS, finished project, ready to present, no blockers
 
 7/15/21 - learned about bootstrap, presented project
+
+7/16/21 - learning more JS, got the project 1 reqs. no blockers
