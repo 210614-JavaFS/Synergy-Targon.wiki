@@ -28,3 +28,5 @@
 7/14/21 - learned html and css, continued working on project
 
 7/15/21 - learned about bootstrap, presented project
+
+7/16/21 - learning more JS like capturing and bubbling, got the project 1 reqs. no blockers
