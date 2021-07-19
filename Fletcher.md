@@ -29,3 +29,7 @@
 7/15/21 - learned about bootstrap, presented project
 
 7/16/21 - learning more JS like DOM, got the project 1 reqs. no blockers
+
+**Week 4:**
+
+7/19/21 - learned about HTTP, AJAX, and JSON, studied for 1:1/QC, no blockers
