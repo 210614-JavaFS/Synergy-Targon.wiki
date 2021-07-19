@@ -30,3 +30,7 @@
 7/15/21 - learned about bootstrap, presented project
 
 7/16/21 - learning more JS like capturing and bubbling, got the project 1 reqs. no blockers
+
+**Week 4:**
+
+7/19/21 - learned about workflow, studied for 1:1/QC, blocker is computer is not working
