@@ -1,6 +1,10 @@
+<br>7/19/21 - Last Friday we learned AJAX, Json, and JS fetch.  Today ill be reviewing them while doing QC.
+<br>No blocker.
+
 **Week 3:**
 
-<br>7/16/21 - 
+<br>7/16/21 - Yesterday we learned JS, today ill review for QC.
+<br>No blocker.
 <br>7/15/21 - Yesterday We did the demo and learned about bootstrap.  Today we will start with project 1.
 <br>No blocker.
 <br>7/14/21 - Yesterday We learned HTML after that I was working on project 0.  Today we will do the project demo.
