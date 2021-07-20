@@ -1,6 +1,7 @@
 **Week 4:**
 
 <br>7/20/21 - Yesterday we did QC, one on one and quiz, Today ill be working on the project 1 and listen to lecture.
+<br>No blocker.
 <br>7/19/21 - Last Friday we learned AJAX, Json, and JS fetch.  Today ill be reviewing them while doing QC.
 <br>No blocker.
 
