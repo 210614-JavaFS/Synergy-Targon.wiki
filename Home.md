@@ -12,4 +12,4 @@ Standups:
 <br> Week 1: [here](https://github.com/210614-JavaFS/Synergy-Targon/wiki/Week-1)
 <br> Week 2: [here](https://github.com/210614-JavaFS/Synergy-Targon/wiki/week-2)
 <br> Week 3: [here](https://github.com/210614-JavaFS/Synergy-Targon/wiki/Week-3)
-<br> Week 4: 
+<br> Week 4: [here](https://github.com/210614-JavaFS/Synergy-Targon/wiki/Week-4)
