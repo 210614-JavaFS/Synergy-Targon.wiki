@@ -33,3 +33,5 @@
 **Week 4:**
 
 7/19/21 - learned about HTTP, AJAX, and JSON, studied for 1:1/QC, no blockers
+
+7/20/21 - prepared for 1:1 and looking forward to todays lesson, no blockers
