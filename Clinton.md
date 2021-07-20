@@ -34,3 +34,5 @@
 **Week 4:**
 
 7/19/21 - learned about workflow, studied for 1:1/QC, blocker is computer is not working
+
+7/20/21 - prepared for 1:1/QC, looking forward to learning whatever we're learning today, only blocker is waiting on new computer to arrive
