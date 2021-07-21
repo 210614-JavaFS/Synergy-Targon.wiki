@@ -37,3 +37,5 @@
 7/19/21 - learned about AJAX and JSON, studied for 1:1/QC, no blockers
 
 7/20/21 - prepared for 1:1/QC, looking forward to the lesson today, no blockers
+
+7/21/21 - learned about servlets, looking forward to the lecture, no blockers
