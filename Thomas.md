@@ -37,3 +37,5 @@
 7/19/21 - learned more about JS, started working on project and studied for 1:1/QC, no blockers
 
 7/20/21 - prepared for 1:1, hope to learn how to connect our HTML and JS to Java, no blockers
+
+7/21/21 - learned about servlets, looking forward to the lecture, no blockers
