@@ -37,3 +37,5 @@
 7/20/21 - prepared for 1:1 and looking forward to todays lesson, no blockers
 
 7/21/21 - learned about servlets, looking forward to the learning about Jenkins, no blockers
+
+7/22/21 - learned about HttpServlet and REST/SOAP, learning DevOps today, no blockers
