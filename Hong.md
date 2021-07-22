@@ -9,6 +9,7 @@
 <br>7/19/21 - Last Friday we learned AJAX, Json, and JS fetch.  Today ill be reviewing them while doing QC.
 <br>No blocker.
 <br>
+<br>
 
 **Week 3:**
 
@@ -23,6 +24,7 @@
 <br>7/12/21 - Last Friday we spent most our time in project 0, I got most of it done.  Today I'll review for quiz and one-on-one.
 <br>No blocker.
 <br>
+<br>
 
 **Week 2:**
 
@@ -34,6 +36,7 @@
 <br>No blocker.
 <br>7/6/21 - Last week we studied AWS and I learned how to use docker and postgreSQL, this week I'll try to finish project 0, get pass the quiz and QC.
 <br>No blocker.
+<br>
 <br>
 
 **Week 1:**
