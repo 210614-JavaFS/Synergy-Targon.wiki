@@ -1,5 +1,7 @@
 **Week 4:**
 
+<br>7/22/21 - Yesterday we learned about jackson, POST and SOAP pattern, today Ill keep working on project 1.
+<br>No blocker.
 <br>7/21/21 - Yesterday we learned about servlet and session, and I have the tables setup, today Ill test the database script and listen to lecture.
 <br>No blocker.
 <br>7/20/21 - Yesterday we did QC, one on one and quiz, Today ill be working on the project 1 and listen to lecture.
