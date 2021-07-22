@@ -40,4 +40,4 @@
 
 7/21/21 - learned about servlets, looking forward to the lecture, no blockers
 
-7/22/21 - learned about REST and SOAP and jacksons
+7/22/21 - learned about REST and SOAP and jacksons, now have the ability to complete the project, no blockers
