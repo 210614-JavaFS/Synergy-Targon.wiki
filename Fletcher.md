@@ -39,3 +39,5 @@
 7/21/21 - learned about servlets, looking forward to the learning about Jenkins, no blockers
 
 7/22/21 - learned about HttpServlet and REST/SOAP, learning DevOps today, no blockers
+
+7/23/21 - learned about Jenkins and TypeScript, plan on doing coding challenge and working on the backend of the project, no blockers
