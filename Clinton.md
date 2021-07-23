@@ -40,3 +40,5 @@
 7/21/21 - learned about servlets, looking forward to the lecture, no blockers
 
 7/22/21 - learned a lot about Jackson along with REST/SOAP, no blockers
+
+7/23/21 - learned about Jenkins, TypeScript, and NodeJS, goal of working on the project, fell behind on lecture so need to rewatch lecture videos.
