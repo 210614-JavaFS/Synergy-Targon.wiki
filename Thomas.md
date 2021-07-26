@@ -43,3 +43,7 @@
 7/22/21 - learned about REST and SOAP and jacksons, now have the ability to complete the project, no blockers
 
 7/23/21 - learned about DevOps and Jenkins, plan on working on the project over the weekend, no blockers
+
+**Week 5:** 
+
+7/26/21 - reviewed and finished learning about TS, blocker is not knowing how to combine JS in with the Servlet
