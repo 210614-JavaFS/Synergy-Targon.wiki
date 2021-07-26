@@ -43,3 +43,7 @@
 7/22/21 - learned a lot about Jackson, able to work on the project more, no blockers
 
 7/23/21 - learned about Jenkins, NodeJS and TypeScript, plan on working on the project, no blockers
+
+**Week 5:** 
+
+7/26/21 - reviewed and studied for the 1:1/QC and worked some on the project, no blockers
