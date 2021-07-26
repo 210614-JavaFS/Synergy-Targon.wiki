@@ -1,3 +1,10 @@
+**Week 5:**
+
+<br>7/19/21 - Last Friday we learned TS, today ill be focus on one on one and test.
+<br>No blocker.
+<br>
+<br>
+
 **Week 4:**
 
 <br>7/23/21 - Yesterday we learned about devops, Jenkins, and TypeScript, today Ill work on project 1 and finish the coding test.
