@@ -1,6 +1,6 @@
 **Week 5:**
 
-<br>7/19/21 - Last Friday we learned TS, today ill be focus on one on one and test.
+<br>7/26/21 - Last Friday we learned TS, today ill be focus on one on one and test.
 <br>No blocker.
 <br>
 <br>
