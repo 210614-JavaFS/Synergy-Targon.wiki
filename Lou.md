@@ -47,3 +47,5 @@
 **Week 5:** 
 
 7/26/21 - reviewed and studied for the 1:1/QC and worked some on the project, no blockers
+
+7/27/21 - reviewed for QC/1:1, continuing top work on the project, no blockers
