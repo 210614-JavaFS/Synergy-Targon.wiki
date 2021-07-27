@@ -45,3 +45,5 @@
 **Week 5:** 
 
 7/26/21 - 
+
+7/27/21 - reviewed for QC/1:1, continued to work on the project, stuck on project and confused how to get connection to work
