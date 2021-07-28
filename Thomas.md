@@ -49,3 +49,5 @@
 7/26/21 - reviewed and finished learning about TS, blocker is not knowing how to combine JS in with the Servlet
 
 7/27/21 - learning about React, continuing to work on project, still stuck on how to get Servlet to work.
+
+7/28/21 - learned about React, Single Page Apps, continued working on project, figured I had servlet correct, no blockers
