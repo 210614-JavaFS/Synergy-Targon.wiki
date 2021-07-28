@@ -1,5 +1,7 @@
 **Week 5:**
 
+<br>7/28/21 - Yesterday we learned react, I created the kanban and redone the requirement organizing. I also added password encryption and reorganized my methods to reduce redundancy for my project. Today Ill keep working on project 1.
+<br>No blocker.
 <br>7/27/21 - Yesterday we did QC and test, I got my html, Java communication setup and finished my login page. Today Ill keep working on project 1.
 <br>No blocker.
 <br>7/26/21 - Last Friday we learned TS, today ill be focus on one on one and test.
