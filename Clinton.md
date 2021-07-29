@@ -50,3 +50,5 @@
 7/27/21 - reviewed for 1:1/QC, going to continue working on the project, feel pretty far behind so need to work to get caught up
 
 7/28/21 - learned about Single page apps and react, continued working on the project, feel like I'm a little behind on project
+
+7/29/21 - learned about routing and handling errors, having an issue with the server
