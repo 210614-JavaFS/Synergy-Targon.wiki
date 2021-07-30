@@ -53,3 +53,5 @@
 7/28/21 - learned about React, Single Page Apps, continued working on project, figured I had servlet correct, no blockers
 
 7/29/21 - learned about Routing and HOC, continuing to work on the project, no blockers
+
+7/30/31 - learned about Redux and reducers, will continuing to work on project, stuck on sending data from html to server
