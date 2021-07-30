@@ -53,3 +53,5 @@
 7/28/21 - learned about react and single page applications, continue to work on the project, no blockers
 
 7/29/21 - learned about routing, continuing to work on the project, no blockers
+
+7/30/21 - learned about redux, will continue working on project, no blockers
