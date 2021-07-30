@@ -51,3 +51,5 @@
 7/28/21 - learned React, continued working on project, got the DAO/DAOImpl all set up, no blockers
 
 7/29/21 - learned about routing, was able to fix issue had with project, no blockers
+
+7/30/31 - learned about redux, will continue working on project, stuck on sending data from the client back to the server
