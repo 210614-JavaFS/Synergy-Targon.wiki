@@ -1,5 +1,7 @@
 **Week 5:**
 
+<br>7/30/21 - Yesterday we learned react redux, I did some work to the back end of my project, Today Ill keep working on project 1.
+<br>No blocker.
 <br>7/29/21 - Yesterday we learned react routing, created a mini project, Today Ill keep working on project 1.
 <br>No blocker.
 <br>7/28/21 - Yesterday we learned react, I created the kanban and redone the requirement organizing. I also added password encryption and reorganized my methods to reduce redundancy for my project. Today Ill keep working on project 1.
