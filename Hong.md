@@ -1,3 +1,8 @@
+**Week 6:**
+
+<br>8/2/21 - Last week we learned Axio, I finished the project over the weekend, however I didn't spend enough time reviewing which might be showing effect today, today Ill use my time wisely and get some studying done.
+<br>No blocker.
+
 **Week 5:**
 
 <br>7/30/21 - Yesterday we learned react redux, I did some work to the back end of my project, Today Ill keep working on project 1.
