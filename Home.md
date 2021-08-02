@@ -3,6 +3,8 @@ Welcome to the Synergy-Targon wiki!<br>
 <br>Retrospective Meeting Notes:
 <br>Project A Retrospective: [here](https://github.com/210614-JavaFS/Synergy-Targon/wiki/Project-A-Retrospective)
 <br>Project B Retrospective: [here](https://github.com/210614-JavaFS/Synergy-Targon/wiki/Project%20B%20Retrospective)
+<br>Project 1 Retrospective: [here](https://github.com/210614-JavaFS/Synergy-Targon/wiki/Project-1-Retrospective)
+
 
 <br>Project Backlog:
 <br>Project B: [projectB_Backlog](https://github.com/210614-JavaFS/Synergy-Targon/wiki/projectB_Backlog)
