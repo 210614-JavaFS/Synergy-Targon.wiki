@@ -55,3 +55,7 @@
 7/29/21 - learned about Routing and HOC, continuing to work on the project, no blockers
 
 7/30/31 - learned about Redux and reducers, will continuing to work on project, stuck on sending data from html to server
+
+**Week 6:**
+
+8/2/21 - learned about Jest and axios, tried working on the project but was unable to get it working
