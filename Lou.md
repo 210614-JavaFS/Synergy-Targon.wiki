@@ -55,3 +55,7 @@
 7/29/21 - learned about routing, continuing to work on the project, no blockers
 
 7/30/21 - learned about redux, will continue working on project, no blockers
+
+**Week 6:**
+
+8/2/21 - learned about Jest and axios, tried working on the project but was unable to get it working
