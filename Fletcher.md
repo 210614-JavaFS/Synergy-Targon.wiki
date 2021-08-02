@@ -53,3 +53,7 @@
 7/29/21 - learned about routing, was able to fix issue had with project, no blockers
 
 7/30/31 - learned about redux, will continue working on project, stuck on sending data from the client back to the server
+
+**Week 6:**
+
+8/2/21 - learned about Jest and axios, tried working on the project but was unable to get it working
