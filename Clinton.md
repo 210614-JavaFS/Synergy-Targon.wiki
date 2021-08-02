@@ -52,3 +52,7 @@
 7/28/21 - learned about Single page apps and react, continued working on the project, feel like I'm a little behind on project
 
 7/29/21 - learned about routing and handling errors, having an issue with the server
+
+**Week 6:**
+
+8/2/21 - learned about Jest and axios, tried working on the project but was unable to get it working
