@@ -57,3 +57,5 @@
 **Week 6:**
 
 8/2/21 - learned about Jest and axios, tried working on the project but was unable to get it working
+
+8/3/21 - did project presentations, quiz, and coding challenge, start project 2 work and continue on project 1 with extension
