@@ -61,3 +61,5 @@
 8/2/21 - learned about Jest and axios, tried working on the project but was unable to get it working
 
 8/3/21 - got an extension on the project, so will try to get it up and running, starting to discuss project 2
+
+8/4/21 - learned about hibernate, continued working on the project 1, will continue planning for project 2
