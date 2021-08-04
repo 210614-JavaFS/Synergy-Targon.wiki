@@ -61,3 +61,5 @@
 8/2/21 - learned about Jest and axios, tried working on the project but was unable to get it working
 
 8/3/21 - did quiz, coding challenge and presented projects, starting project 2 planning
+
+8/4/21 - learned about hibernate, reviewed some about react, will continue planning for project 2
