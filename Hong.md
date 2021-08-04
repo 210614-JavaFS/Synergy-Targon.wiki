@@ -1,6 +1,6 @@
 **Week 6:**
 
-<br>8/4/21 - Yesterday we did QC and learned , today I'll learn lecture with tim and I have great need to review React.
+<br>8/4/21 - Yesterday we did QC and learned ORM, today I'll learn lecture with tim and I have great need to review React.
 <br>No blocker.
 <br>8/3/21 - Yesterday was demo day, I'll be reviewing for QC today.
 <br>No blocker.
