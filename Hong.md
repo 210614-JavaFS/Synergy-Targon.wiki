@@ -1,5 +1,7 @@
 **Week 6:**
 
+<br>8/4/21 - Yesterday we did QC and learned , today I'll learn lecture with tim and I have great need to review React.
+<br>No blocker.
 <br>8/3/21 - Yesterday was demo day, I'll be reviewing for QC today.
 <br>No blocker.
 <br>8/2/21 - Last week we learned Axio, I finished the project over the weekend, however I didn't spend enough time reviewing which might be showing effect today, today Ill use my time wisely and get some studying done.
