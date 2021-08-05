@@ -8,6 +8,8 @@
 <br>No blocker.
 <br>8/2/21 - Last week we learned Axio, I finished the project over the weekend, however I didn't spend enough time reviewing which might be showing effect today, today Ill use my time wisely and get some studying done.
 <br>No blocker.
+<br>
+<br>
 
 **Week 5:**
 
