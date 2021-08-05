@@ -60,3 +60,5 @@
 8/3/21 - project 1 presentations, introduced project 2 and will start planning for it
 
 8/4/21 - learned about hibernate, worked on project 1, will continue planning for project 2
+
+8/5/21 - learned about Spring Beans and more about hibernate
