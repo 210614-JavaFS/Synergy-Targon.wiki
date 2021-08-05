@@ -61,3 +61,5 @@
 8/3/21 - did project presentations, quiz, and coding challenge, start project 2 work and continue on project 1 with extension
 
 8/4/21 - learned about hibernate, continued working on project 1, and will continue planning for project 2
+
+8/5/21 - learned about Spring Beans and more about hibernate
