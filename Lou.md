@@ -63,3 +63,5 @@
 8/3/21 - did quiz, coding challenge and presented projects, starting project 2 planning
 
 8/4/21 - learned about hibernate, reviewed some about react, will continue planning for project 2
+
+8/5/21 - learned about Spring Beans and more about hibernate
