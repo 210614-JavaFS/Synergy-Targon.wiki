@@ -1,7 +1,7 @@
 **Week 6:**
 
 <br>8/6/21 - Yesterday learned spring ORM, today i'll be reviewing React while listening to lecture, once I done with reviewing I'll start project 2.
-No blocker.
+<br>No blocker.
 <br>8/5/21 - Yesterday learned hibernate, spring framework, today i'll be reviewing React while listening to lecture.
 <br>No blocker.
 <br>8/4/21 - Yesterday we did QC and learned ORM and hibernate, today I'll learn lecture with tim and I have great need to review React.
