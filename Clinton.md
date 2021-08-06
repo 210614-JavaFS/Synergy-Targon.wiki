@@ -62,3 +62,5 @@
 8/4/21 - learned about hibernate, worked on project 1, will continue planning for project 2
 
 8/5/21 - learned about Spring Beans and more about hibernate
+
+8/6/21 - learned more about Spring
